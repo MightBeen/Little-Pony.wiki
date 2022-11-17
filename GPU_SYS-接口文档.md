@@ -38,30 +38,30 @@
 返回示例：
 ```json
 {
-    "code": 200,
-    "msg": "操作成功",
-    "data": {
+    "code": 200,
+    "msg": "操作成功",
+    "data": {
         // Portainer用户令牌（必须为管理员用户）
-        "portainerAccessToken": "ptr_XxtFqKsKO+bJZdXRqHTCw6TrYCaBkG3nT/kcbaKAN7M=",
-        // potainerUrl
-      	"portainerUrl": "http://8.140.117.144:9000/api",
-        // 工单系统令牌
-      	"wosAccessToken": "123www",
-        // 工单系统url
-      	"wosUrl": "http://localhost:8080/backendApi",
+        "portainerAccessToken": "ptr_XxtFqKsKO+bJZdXRqHTCw6TrYCaBkG3nT/kcbaKAN7M=",
+        // potainerUrl
+      	"portainerUrl": "http://8.140.117.144:9000/api",
+        // 工单系统令牌
+      	"wosAccessToken": "123www",
+        // 工单系统url
+      	"wosUrl": "http://localhost:8080/backendApi",
         // 更新时间间隔（单位：秒）
-      	"timerCheck": 60,
+      	"timerCheck": 60,
       	//(保留)
-        "timerGroupGpuExpire": 6,
-        //(保留）
-      	"timerSingleGpuExpire": 6,
+        "timerGroupGpuExpire": 6,
+        //(保留）
+      	"timerSingleGpuExpire": 6,
         // （未启用）独占型Gpu资源自动清理时间 （单位：月）
-        "timerGroupGpuClear": 6,
+        "timerGroupGpuClear": 6,
         // （未启用）共享型Gpu资源自动清理时间 （单位：月）
-        "timerSingleGpuClear": 6,
-        // 自动更新开关
-      	"autoCheck": true
-    }
+        "timerSingleGpuClear": 6,
+        // 自动更新开关
+      	"autoCheck": true
+    }
 }
 ```
 
@@ -71,8 +71,8 @@
 ```json
 {
   // "[需要修改的设置名称]": [value]
-  "timerGroupGpuExpire": 3,
-  "timerSingleGpuExpire": 4
+  "timerGroupGpuExpire": 3,
+  "timerSingleGpuExpire": 4
 }
 ```
 	返回修改后的设置，内容与Get相同
